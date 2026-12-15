@@ -15,3 +15,6 @@ UPS Configuration
 
 ## Runbooks
 - [SSH Hardening & 1Password Agent Setup](./ssh-hardening.md)
+
+## Runbooks
+- [SSH Hardening & 1Password Agent Setup](./ssh-hardening.md)
