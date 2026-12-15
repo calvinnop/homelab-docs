@@ -9,3 +9,6 @@ UPS Configuration
     Behavior: Shuts down safely at 10% battery or 5 minutes runtime.
 
 
+
+## Runbooks
+- [SSH Hardening & 1Password Agent Setup](./ssh-hardening.md)
