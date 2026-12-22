@@ -18,3 +18,4 @@ UPS Configuration
 
 ## CLI Utilities
 - `glow` — Terminal Markdown renderer (`sudo apt install glow`)
+- [Cloudflare Zero Trust Tunnel for n8n](./cloudflare-zero-trust-n8n.md)
