@@ -30,3 +30,10 @@ docker compose logs -f n8n
 - [x] Enabled 2FA in n8n UI.
 - [ ] Verify one scheduled/manual run of the **Flight Deals - LAX to NYC** workflow (`Gmail` -> `Ollama` -> `ntfy`).
 - [ ] Copy the backup folder off-SSD to the 4TB external HDD / `rclone` Google Drive backup target.
+
+### Post-Update Follow-Ups (Flight Deals - LAX to NYC)
+- **Unified Dual-Gmail Triggers:** Confirmed both `Gmail Trigger - Primary` (`primary inbox`) and `Gmail Trigger - Secondary` (`secondary inbox`) are wired and published.
+- **Node Cleanup:** Renamed HTTP nodes to `Ollama - Parse Deal` and `ntfy - Send Alert` (verified `Code in JavaScript` uses `$input.first()`, with no hardcoded node names).
+- **Ollama Prompt Tuning (`qwen2.5:7b`):** Added explicit `is_match` rules (LAX → JFK/LGA/EWR, depart 2027-03-15 to 2027-03-31, return ≤ 2027-04-07, USD price; do not fail if `stops`/cabin are missing) and enforced 3-letter `airport_code` output (no `LAX-` prefix).
+- **Dynamic Notification Header:** Verified `ntfy` pushes include the triggering inbox label (e.g., `Flight Deal - Secondary (calvin.nop)`) via end-to-end test.
+- **Status:** Workflow published and running autonomously; `false` branch left unconnected.
