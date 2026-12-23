@@ -28,7 +28,7 @@ docker compose logs -f n8n
 
 ## Post-Update Checks & Follow-Ups
 - [x] Enabled 2FA in n8n UI.
-- [ ] Verify one scheduled/manual run of the **Flight Deals - LAX to NYC** workflow (`Gmail` -> `Ollama` -> `ntfy`).
+- [x] Verify one scheduled/manual run of the **Flight Deals - LAX to NYC** workflow (`Gmail` -> `Ollama` -> `ntfy`).
 - [ ] Copy the backup folder off-SSD to the 4TB external HDD / `rclone` Google Drive backup target.
 
 ### Post-Update Follow-Ups (Flight Deals - LAX to NYC)
