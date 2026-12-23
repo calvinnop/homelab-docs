@@ -14,14 +14,14 @@ To enable secure remote management and external webhook ingestion (e.g., Telegra
                              (Outbound QUIC Tunnel / No Open Router Ports)
                                             │
                                             ▼
-                             ┌──────────────────────────────┐
-                             │ Docker Bridge Network (ai_net)│
-                             │                              │
-                             │  [ cloudflared ] ─HTTP─▶ [ n8n ]
-                             │                          │
-                             │                          ▼
-                             │                      [ ollama ]
-                             └──────────────────────────────┘
+                             ┌─────────────────────────────────┐
+                             │ Docker Bridge Network (ai_net)  │
+                             │                                 │
+                             │  [ cloudflared ] ─HTTP─▶ [ n8n ]│
+                             │                           │     │
+                             │                           ▼     │
+                             │                       [ ollama ]│
+                             └─────────────────────────────────┘
 ```
 
 ## Security Controls Implemented
