@@ -40,3 +40,7 @@ Daily Backups (cron)
 
 * [`docs/2026-12-22-n8n-backup-and-update.md`](docs/2026-12-22-n8n-backup-and-update.md) — n8n backup, upgrade log, and Flight Deals post-update verification checklist.
 * `scripts/backup-homelab.sh` — Automated snapshot, local HDD copy, and `rclone` cloud sync script.
+
+## Changelog
+
+See [CHANGELOG.md](./CHANGELOG.md) for a dated timeline of changes and maintenance checks.
