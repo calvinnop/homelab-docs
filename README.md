@@ -44,3 +44,5 @@ Daily Backups (cron)
 ## Changelog
 
 See [CHANGELOG.md](./CHANGELOG.md) for a dated timeline of changes and maintenance checks.
+
+- [Telegram Approval Flow (n8n + Cloudflare Zero Trust)](docs/telegram-approval-flow.md)
