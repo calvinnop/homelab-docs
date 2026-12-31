@@ -15,7 +15,7 @@ UPS Configuration
 
 - [AI Stack (Ollama + n8n)](ai-stack.md)
 - [2026-12-22 n8n Backup & Update (3.6.4 → 3.7.4)](./2026-12-22-n8n-backup-and-update.md)
+- [Cloudflare Zero Trust Tunnel for n8n](./cloudflare-zero-trust-n8n.md)
 
 ## CLI Utilities
 - `glow` — Terminal Markdown renderer (`sudo apt install glow`)
-- [Cloudflare Zero Trust Tunnel for n8n](./cloudflare-zero-trust-n8n.md)
