@@ -1,5 +1,10 @@
 # Homelab Changelog
 
+### 2026-12-30 — Cloudflare Zero Trust Policy Cleanup
+
+* **Webhook Bypass Removed:** Removed the flagged `/webhook/*` application/bypass policy from the Cloudflare Zero Trust Access dashboard after confirming no active n8n workflows use Webhook triggers.
+* **Access Verification:** Confirmed the main n8n web UI remains protected behind the primary Cloudflare Zero Trust Access login policy. If webhook-triggered workflows (e.g., Telegram relay) are added later, a narrowly scoped route with workflow-level authentication will be re-added.
+
 ### 2026-12-23 — SSH Access & Automated Backup Verification
 
 * **SSH Authentication:** Configured passwordless SSH access from the laptop to the homelab server using the **1Password SSH Agent** with an Ed25519 key (added to `~/.ssh/authorized_keys` over the local network).
